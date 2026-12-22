@@ -1,0 +1,55 @@
+{
+	"name": "pi-cmd-z-undo-redo",
+	"version": "1.0.0",
+	"description": "Pi extension that adds Cmd+Z / Cmd+Shift+Z undo and redo to the prompt editor and input fields.",
+	"type": "module",
+	"license": "MIT",
+	"author": "Sebastiano Poggi",
+	"homepage": "https://github.com/rock3r/pi-undo-redo#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/rock3r/pi-undo-redo.git"
+	},
+	"bugs": {
+		"url": "https://github.com/rock3r/pi-undo-redo/issues"
+	},
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"pi",
+		"undo",
+		"redo",
+		"cmd-z",
+		"tui"
+	],
+	"pi": {
+		"extensions": [
+			"./index.ts"
+		]
+	},
+	"files": [
+		"index.ts",
+		"src",
+		"README.md",
+		"CHANGELOG.md",
+		"LICENSE"
+	],
+	"scripts": {
+		"test": "node --test test/*.test.ts",
+		"typecheck": "tsc --noEmit",
+		"check": "npm run typecheck && npm test"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*",
+		"@earendil-works/pi-tui": "*"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-coding-agent": "1.11.0",
+		"@earendil-works/pi-tui": "1.11.0",
+		"@types/node": "22.19.19",
+		"typescript": "5.9.3"
+	},
+	"engines": {
+		"node": ">=22.19.0"
+	}
+}
